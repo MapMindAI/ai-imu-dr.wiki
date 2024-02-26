@@ -11,8 +11,14 @@
 <img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/65ecd7f2-3ed6-4c9f-835f-9045319dff40" width="30%"/>
 </div>
 
+## Tests
 
 test trajectory : 
 <div align="center">    
 <img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/e1c626c7-5229-4a24-81f2-b1e83cf50c0f" width="60%"/>
+</div>
+
+test phone session : 
+<div align="center">    
+<img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/2a5c4464-3646-4138-b8fe-25c57abeafcb" width="30%"/>
 </div>
