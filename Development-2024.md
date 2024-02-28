@@ -20,10 +20,10 @@ test trajectory :
 
 test phone session : 
 <div align="center">    
-<img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/2a5c4464-3646-4138-b8fe-25c57abeafcb" width="30%"/>
+<img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/2a5c4464-3646-4138-b8fe-25c57abeafcb" width="40%"/>
 </div>
 
 delta velocity heat map :
 <div align="center">    
-<img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/58470861-4bd4-4e22-b788-906f8d635133" width="30%"/>
+<img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/58470861-4bd4-4e22-b788-906f8d635133" width="40%"/>
 </div>
