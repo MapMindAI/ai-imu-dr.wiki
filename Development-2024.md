@@ -27,3 +27,10 @@ delta velocity heat map :
 <div align="center">    
 <img src="https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/58470861-4bd4-4e22-b788-906f8d635133" width="40%"/>
 </div>
+
+**problem**: estimation of delta velocity is actually the same as accelerator calibration.
+* As delta velocity is dv = dt * acc. since dt is constant, we set dt = 1, then dv = acc.
+* as a result, this network cannot reduce draft (accumulated error in position)
+
+
+**Next step** : give the current velocity estimate the next velocity.
