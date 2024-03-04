@@ -1,5 +1,20 @@
 
-# 2024/02
+# 2024/03 velocity prediction
+
+https://github.com/yeliu-deepmirror/ai-imu-dr/pull/8
+
+![dmvelnet_train](https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/1b443edb-58b9-45d3-862a-ec0a3e233c75)
+
+
+| test NX data | test phone data | 
+|-----------------------|----------------|
+| ![csxczx](https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/5c741c52-8021-4912-9b18-cb68a8f93ea6) | ![sssss](https://github.com/yeliu-deepmirror/ai-imu-dr/assets/74998488/b6005cc3-b72c-4244-9f30-7441ff3a2411) | 
+| with same sensor source, the model can predict next velocity pretty well (but it performs bad when starting engine) <br> **we can avoid this by add higher covariance when starting**. | when used in phone data, the model can go accelerate abnormally. <br> (1) **we should train more in phone data** <br> (2) or add a calibration module before sending input into the model (**imu-car extrinsics and imu intrinsics**). |
+
+
+
+
+# 2024/02 delta velocity prediction
 
 * https://github.com/yeliu-deepmirror/ai-imu-dr/pull/4
 * https://github.com/yeliu-deepmirror/ai-imu-dr/pull/5
